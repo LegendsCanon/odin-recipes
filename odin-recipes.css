@@ -1,41 +1,44 @@
+a:link {
+    color: rgb(255, 165, 0);
+}
+
+a:visited {
+    color: rgb(255, 255, 0);
+}
+
+img {
+    height: auto;
+    width: 400px;
+}
+
+h3 {
+    text-decoration: underline;
+    font-style: italic;
+}
+
+strong {
+    color: #00D100;
+}
 .theme {
   font-family: Garamond, Georgia;
   background-color: rgb(32, 32, 32);
   color: white;
 }
 
-body {
-  margin: 0;
+.header,
+.card {
+    background-color: #202524;
 }
 
-a:link {
-  color: orange;
+.card li {
+    padding: 10px;
 }
 
-a:visited {
-  color: yellow;
-}
-
-.landing-header {
-  background-color: rgb(43, 43, 43);
+.header li {
+  display: inline;
   padding: 0 1em 0 1em;
 }
 
-.landing-header h1 {
-  text-align: center;
-}
-
-.landing-container {
-  text-align: center;
-}
-
-.landing-container ul {
-  display: inline-block;
-  text-align: left;
-  list-style-type: none;
-  background-color: rgb(43, 43, 43);;
-}
-
-.landing-container li {
-  padding: 10px;
+.header .title {
+    font-weight: bold;
 }
