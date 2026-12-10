@@ -1,0 +1,41 @@
+.theme {
+  font-family: Garamond, Georgia;
+  background-color: rgb(32, 32, 32);
+  color: white;
+}
+
+body {
+  margin: 0;
+}
+
+a:link {
+  color: orange;
+}
+
+a:visited {
+  color: yellow;
+}
+
+.landing-header {
+  background-color: rgb(43, 43, 43);
+  padding: 0 1em 0 1em;
+}
+
+.landing-header h1 {
+  text-align: center;
+}
+
+.landing-container {
+  text-align: center;
+}
+
+.landing-container ul {
+  display: inline-block;
+  text-align: left;
+  list-style-type: none;
+  background-color: rgb(43, 43, 43);;
+}
+
+.landing-container li {
+  padding: 10px;
+}
